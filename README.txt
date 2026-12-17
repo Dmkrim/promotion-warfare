@@ -146,3 +146,8 @@ V17 (new): levels and Reset buttons for the games.
 - Daily Spin has nothing to finish (one lucky spin a day), so it is unchanged.
 - Buzzword Bingo: the old free card is still there under the button "Free card (classic)".
 - Saved on the phone in the key pw_lv17. Old scores are not lost. Menu unchanged.
+
+V18 (new): HiProgress link changed.
+- All HiProgress links now open https://products.hiprogress.com (top banner, footer, and the printed Action Plan footer).
+- Privacy policy (privacy.html and the in-app page): "Links to our HiProgress products site", date 17 December 2026.
+- CHANGED files: index.html, privacy.html, sw.js (cache v18), js/v6.js, js/howto.js, README.txt.
