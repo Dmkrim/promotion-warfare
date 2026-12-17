@@ -388,7 +388,7 @@
     var tasks = [].map.call(document.querySelectorAll('#plan-checklist > div'), function (d) { var i = d.querySelector('input'), l = d.querySelector('label'); return '<li>' + (i && i.checked ? '☑' : '☐') + ' ' + esc(l ? l.textContent.trim() : '') + '</li>'; });
     if (tasks.length) h += '<h3>Tactical to-do list</h3><ul class="pr-chk">' + tasks.join('') + '</ul>';
     h += '<h2>5. Wins Journal</h2>' + (wins.length ? '<ul>' + wins.map(function (w) { return '<li>' + esc(w.d || '') + ' – ' + esc(w.t) + '</li>'; }).join('') + '</ul>' : '<p><i>No wins yet</i></p>');
-    h += '<p class="pr-foot">Made with Promotion Warfare · HiProgress · hiprogress.etsy.com</p>';
+    h += '<p class="pr-foot">Made with Promotion Warfare · HiProgress · products.hiprogress.com</p>';
     return h;
   }
   window.printDossier = function () {
